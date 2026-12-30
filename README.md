@@ -21,6 +21,8 @@ The Biowear Node is a small 2-layer board meant to sit on a shin or ankle strap.
 
 > **Status in one line:** the design is complete and checked in KiCad, but neither version has been fabricated or tested on hardware yet, and no firmware is included.
 
+Provided as is, without warranty. Use at your own risk; see [Disclaimer](#disclaimer).
+
 ## Contents
 
 - [The two versions](#the-two-versions)
@@ -36,6 +38,7 @@ The Biowear Node is a small 2-layer board meant to sit on a shin or ankle strap.
 - [Design checks](#design-checks)
 - [Status and limitations](#status-and-limitations)
 - [Contributing](#contributing)
+- [Disclaimer](#disclaimer)
 - [License](#license)
 
 ## The two versions
@@ -237,6 +240,14 @@ These are naming, metadata and tool-setup differences, not wiring errors, but th
 ## Contributing
 
 Issues and pull requests are welcome, especially build reports, measurements and firmware once boards exist. Please say which version (SMD or THT) a report refers to, and keep the two project folders separate.
+
+## Disclaimer
+
+- **No warranty.** The design files in this repository are provided "as is", without warranty of any kind, express or implied, including any warranty of fitness for a particular purpose.
+- **Untested design.** This design has not been fabricated or tested on hardware. Anyone who builds, modifies or uses it does so entirely at their own risk and is responsible for checking that it is safe and suitable for their intended use.
+- **No liability.** The author, Aasutosh Verma, and Anviar Technologies accept no liability for any damage, injury, data loss or other loss caused by using these files or any hardware made from them.
+- **Research use only.** This board is intended for research and prototyping. It is not a certified medical device and must not be used for diagnosis or treatment. Take care when handling and connecting LiPo batteries, and when placing electrodes on skin.
+- **License terms.** This disclaimer is in addition to Sections 7 and 8 of the [Apache License 2.0](LICENSE), which cover warranty and limitation of liability.
 
 ## License
 
