@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Anviar_Biowear")(type "KiCad")(uri "${KIPRJMOD}/Anviar_Biowear.pretty")(options "")(descr "Anviar Biowear Node custom footprints"))
+)

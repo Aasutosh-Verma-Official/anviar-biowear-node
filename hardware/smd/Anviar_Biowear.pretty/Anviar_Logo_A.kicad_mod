@@ -1,0 +1,13 @@
+(footprint "Anviar_Logo_A"
+  (version 20241229)
+  (generator "anviar_biowear_gen")
+  (layer "F.Cu")
+  (descr "Anviar Technologies white A logo (F.SilkS only, board-only)")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (property "Reference" "LOGO1" (at 0 -4.5 0) (layer "F.SilkS") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+  (property "Value" "ANVIAR_LOGO" (at 0 4.5 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+  (fp_poly (pts (xy 1.103 1.071) (xy 1.495 1.880) (xy 1.566 1.998) (xy 1.676 2.103) (xy 1.819 2.158) (xy 2.013 2.145) (xy 2.202 2.053) (xy 2.324 1.926) (xy 2.383 1.817) (xy 2.417 1.686) (xy 2.358 1.678) (xy 2.286 1.514) (xy 2.122 1.350) (xy 1.878 1.210) (xy 1.663 1.135) (xy 1.394 1.080)) (stroke (width 0.05) (type solid)) (fill solid) (layer "F.SilkS"))
+  (fp_poly (pts (xy 2.417 1.489) (xy 2.370 1.316) (xy 2.311 1.324) (xy 2.105 1.097) (xy 1.954 0.975) (xy 1.554 0.747) (xy 1.221 0.625) (xy 0.863 0.545) (xy 0.834 0.490) (xy 0.581 0.465) (xy 0.177 0.482) (xy -0.345 0.596) (xy -0.623 0.697) (xy -0.897 0.823) (xy -0.889 0.870) (xy -1.322 1.682) (xy -1.377 1.846) (xy -1.381 1.956) (xy -1.351 2.031) (xy -1.250 2.086) (xy -1.238 2.137) (xy -1.095 2.095) (xy -0.850 1.977) (xy -0.143 1.476) (xy 0.202 1.278) (xy 0.627 1.110) (xy 1.061 1.025) (xy 1.070 0.991) (xy 1.103 0.975) (xy 1.453 0.987) (xy 1.861 1.097) (xy 2.080 1.202) (xy 2.215 1.295) (xy 2.345 1.425) (xy 2.421 1.556)) (stroke (width 0.05) (type solid)) (fill solid) (layer "F.SilkS"))
+  (fp_poly (pts (xy 0.530 -1.409) (xy 0.337 -1.231) (xy 0.143 -0.962) (xy 0.105 -0.950) (xy 0.850 0.465) (xy 0.897 0.449) (xy 1.213 0.520) (xy 1.655 0.684) (xy 1.916 0.827) (xy 2.198 1.046) (xy 2.341 1.202) (xy 2.270 1.042) (xy 0.855 -1.547) (xy 0.834 -1.522) (xy 0.775 -1.526) (xy 0.686 -1.501)) (stroke (width 0.05) (type solid)) (fill solid) (layer "F.SilkS"))
+  (fp_poly (pts (xy 0.425 -2.103) (xy 0.265 -2.170) (xy 0.130 -2.196) (xy -0.021 -2.196) (xy -0.147 -2.170) (xy -0.307 -2.103) (xy -0.409 -2.036) (xy -0.543 -1.905) (xy -0.636 -1.770) (xy -2.379 1.333) (xy -2.425 1.556) (xy -2.400 1.750) (xy -2.290 1.956) (xy -2.151 2.078) (xy -1.962 2.162) (xy -1.794 2.191) (xy -1.545 2.191) (xy -1.343 2.162) (xy -1.427 2.103) (xy -1.482 1.985) (xy -1.482 1.846) (xy -1.419 1.649) (xy -0.981 0.823) (xy -0.947 0.806) (xy -0.918 0.815) (xy 0.071 -0.945) (xy 0.050 -0.987) (xy 0.059 -1.025) (xy 0.236 -1.274) (xy 0.455 -1.480) (xy 0.678 -1.606) (xy 0.762 -1.627) (xy 0.817 -1.619) (xy 0.636 -1.926) (xy 0.560 -2.006)) (stroke (width 0.05) (type solid)) (fill solid) (layer "F.SilkS"))
+)

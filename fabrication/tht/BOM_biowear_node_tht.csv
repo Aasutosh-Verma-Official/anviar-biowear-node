@@ -1,0 +1,50 @@
+Ref,Value,Footprint,Qty,Robu_or_Local_Part_Name,Package_Type,Est_NPR,Description
+U1,XIAO_ESP32S3,Anviar_Biowear:Seeed_XIAO_ESP32S3_THT,1,Seeed XIAO ESP32-S3 (non-Sense) + 2x 1x7 2.54mm Female Header,Module+Headers,1950.0,Seeed XIAO ESP32-S3 plugged into 2x 1x7 female headers (15.24mm spacing); 2 short wires from underside BAT+/BAT- pads to board BAT+/BAT- THT pads
+Q1,NDP6020P,Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown,1,"onsemi NDP6020P P-Channel Logic-Level MOSFET TO-220 (mount horizontal, tab down)",THT,180.0,"P-MOSFET -20V -24A TO-220-3 (1:G, 2:D, 3:S), Rds(on)<=70mR @ Vgs=-2.7V, bidirectional LiPo reverse-polarity protection; horizontal tab-down mounting"
+R5,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,10k Ohm 1/4W 1% Metal Film Axial Resistor,THT,2.0,Q1 gate pull-down resistor 10k 1/4W
+C5,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"VBAT_PROT bulk decoupling 10uF radial MLCC; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C6,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,VBAT_PROT HF bypass 100nF ceramic
+C1,100uF,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,1,"100uF 10V-16V Low-ESR Radial Electrolytic Capacitor (D5mm, P2mm)",THT,10.0,3V3 star bulk reservoir 100uF 10V radial electrolytic (low-ESR)
+C2,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"3V3 star bulk MLCC #1 10uF; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C3,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"3V3 star bulk MLCC #2 10uF; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C4,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,3V3 star HF bypass 100nF ceramic
+FB1,Ferrite_Bead,Inductor_THT:L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1,1,Axial Ferrite Bead 3.5x5mm (e.g. Murata BL01RN1A2A2 / Fair-Rite 2743002112),THT,25.0,Axial ferrite bead isolating quiet +3V3_A analog rail from digital +3V3
+C7,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"+3V3_A post-bead bulk 10uF MLCC; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C8,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,+3V3_A post-bead HF bypass 100nF ceramic
+C9,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"J2 I2C1 local bulk 10uF MLCC; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C10,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,J2 I2C1 local bypass 100nF ceramic
+C11,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"J3 I2C2 local bulk 10uF MLCC; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C12,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,J3 I2C2 local bypass 100nF ceramic
+C13,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"J4 UART local bulk 10uF MLCC; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C14,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,J4 UART local bypass 100nF ceramic
+C15,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"J5 ANALOG1 local bulk 10uF MLCC; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C16,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,J5 ANALOG1 local bypass 100nF ceramic
+C17,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"J6 ANALOG2 local bulk 10uF MLCC; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C18,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,J6 ANALOG2 local bypass 100nF ceramic
+C19,10uF 25V,Anviar_Biowear:C_Disc_MLCC_L4.0mm_W2.5mm_P2.50mm,1,TDK FG18X5R1E106MRT00 10uF 25V X5R Radial Dipped MLCC (2.5mm pitch),THT,37.0,"J7 INSOLE local bulk 10uF MLCC; low-profile dipped MLCC, max 4.0 x 2.5 x 5.5 mm"
+C20,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,J7 INSOLE local bypass 100nF ceramic
+R1,4.7k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,4.7k Ohm 1/4W 1% Metal Film Axial Resistor,THT,2.0,I2C SDA pull-up 4.7k 1/4W
+R2,4.7k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,4.7k Ohm 1/4W 1% Metal Film Axial Resistor,THT,2.0,I2C SCL pull-up 4.7k 1/4W
+R3,100R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,100 Ohm 1/4W 1% Metal Film Axial Resistor,THT,2.0,ANALOG1 RC anti-alias series 100R 1/4W
+C21,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,ANALOG1 RC filter cap 100nF (fc=15.9kHz)
+R4,100R,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,100 Ohm 1/4W 1% Metal Film Axial Resistor,THT,2.0,ANALOG2 RC anti-alias series 100R 1/4W
+C22,100nF,Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm,1,100nF (104) 50V Ceramic Disc/MLCC Capacitor (2.54mm pitch),THT,3.0,ANALOG2 RC filter cap 100nF (fc=15.9kHz)
+J1,BATT_PH2,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,1,JST-PH 2.0mm 2-Pin Vertical THT Header (B2B-PH-K),THT,15.0,"1S LiPo Battery Port (1:BAT-, 2:BAT+)"
+J2,I2C1_PH4,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,1,JST-PH 2.0mm 4-Pin Vertical THT Header (B4B-PH-K),THT,20.0,"I2C1 Port (1:GND, 2:3V3, 3:SDA, 4:SCL) - PH-4 THT"
+J3,I2C2_PH4,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,1,JST-PH 2.0mm 4-Pin Vertical THT Header (B4B-PH-K),THT,20.0,"I2C2 Port (1:GND, 2:3V3, 3:SDA, 4:SCL) - PH-4 THT"
+J4,UART_PH4,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,1,JST-PH 2.0mm 4-Pin Vertical THT Header (B4B-PH-K),THT,20.0,"UART-RVC Port (1:GND, 2:3V3, 3:RX, 4:NC) - PH-4 THT"
+J5,ANALOG1_PH3,Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical,1,JST-PH 2.0mm 3-Pin Vertical THT Header (B3B-PH-K),THT,18.0,"Analog1/EMG1 Port (1:3V3_A, 2:GND, 3:SIG)"
+J6,ANALOG2_PH3,Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical,1,JST-PH 2.0mm 3-Pin Vertical THT Header (B3B-PH-K),THT,18.0,"Analog2/EMG2 Port (1:3V3_A, 2:GND, 3:SIG)"
+J7,INSOLE_PH6,Connector_JST:JST_PH_B6B-PH-K_1x06_P2.00mm_Vertical,1,JST-PH 2.0mm 6-Pin Vertical THT Header (B6B-PH-K),THT,25.0,"Insole 8-ch Mux Port (1:GND, 2:3V3_A, 3:SIG, 4:S0, 5:S1, 6:S2)"
+TP1,TP_VBAT_RAW,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point VBAT_RAW (B+)
+TP2,TP_VBAT_PROT,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point VBAT_PROT (BP)
+TP3,TP_3V3,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point +3V3 star rail (3V)
+TP4,TP_3V3_A,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point +3V3_A analog rail (3A)
+TP5,TP_GND,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point GND reference (G)
+TP6,TP_I2C_SDA,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point I2C SDA
+TP7,TP_I2C_SCL,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point I2C SCL
+TP8,TP_UART_RX,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point UART RX
+TP9,TP_INSOLE,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point INSOLE_SIG
+TP10,TP_A1_ADC,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point ANALOG1_ADC
+TP11,TP_A2_ADC,TestPoint:TestPoint_Loop_D1.80mm_Drill1.0mm_Beaded,1,"THT Test Point Loop (1.0mm drill, or 1-pin 2.54mm male header)",THT,5.0,Test point ANALOG2_ADC
+TOTAL,,,48,All THT components + XIAO ESP32-S3 (excl. bare PCB & LiPo),,2769.0,
